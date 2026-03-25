@@ -1,6 +1,6 @@
 const botaoIncrementar = document.getElementById('incrementar');
 const botaoDecrementar = document.getElementById('decrementar');
-const visualizaNumero = document.getElementById('contator-numero'); 
+const visualizaNumero = document.getElementById('contador-numero'); 
 
 const inputTexto = document.getElementById('campo-entrada');
 const mostraCaracteres = document.getElementById('contador-caracteres');
